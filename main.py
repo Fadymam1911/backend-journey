@@ -3,3 +3,7 @@ app=FastAPI()
 @app.get("/")
 def read_root():
     return {"Hello": "World"}
+
+@app.get("/about")
+def read_about():
+    return {"My name is": "Fady" , "Learning" : "Backend"}
